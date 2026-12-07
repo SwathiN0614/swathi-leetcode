@@ -1,23 +1,14 @@
-// Last updated: 8/13/2026, 3:50:08 PM
-class Solution {
-    public void moveZeroes(int[] nums) {
-        if (nums.length == 1) {
-            return;
-        }
-
-        int nonZeroIndex = 0;
-
-        for (int i = 0; i < nums.length; i++) {
-            if (nums[i] != 0) {
-                nums[nonZeroIndex] = nums[i];
-                nonZeroIndex++;
-            }
-        }
-
-       
-         while(nonZeroIndex<nums.length){
-            nums[nonZeroIndex] = 0;
-            nonZeroIndex++;
-        }
-    }
-}
+// Last updated: 12/7/2026, 2:41:39 PM
+1class Solution {
+2    public void moveZeroes(int[] nums) {
+3        int j=0;
+4        for(int i=0;i<nums.length;i++){
+5            if(nums[i]!=0){
+6                int temp=nums[i];
+7                nums[i]=nums[j];
+8                nums[j]=temp;
+9                j++;
+10            }
+11        }
+12    }
+13}
